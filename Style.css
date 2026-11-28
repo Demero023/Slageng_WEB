@@ -31,7 +31,25 @@
   background-color: #ff2d95;
   box-shadow: 0 8px 30px rgba(255, 45, 149, 0.6);
 }
-
+.floating-book-btn2 {
+  position: relative;
+  bottom: 20px;
+  background-color: #1e5fab;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: none;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgb(251, 249, 250);
+  transition: all 0.3s ease;
+}
+.floating-book-btn2:hover {
+  transform: scale(1.1);
+  background-color: #1e5fab;
+  box-shadow: 0 8px 30px rgba(251, 249, 250);
+}
 body {
   background-color: #0d0b1a;
   color: white;

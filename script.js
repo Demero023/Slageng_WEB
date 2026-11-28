@@ -133,7 +133,7 @@ let deferredPrompt;
 
 window.addEventListener("beforeinstallprompt", (e) => {
   //Prevent chrom from showing its banner
-  e.preventDefault;
+  e.preventDefault();
   deferredPrompt = e;
 
   //trigger native install
