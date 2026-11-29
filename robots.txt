@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slageng.co.za/sitemap.xml
